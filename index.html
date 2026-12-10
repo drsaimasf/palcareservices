@@ -334,7 +334,7 @@ footer a:hover{color:#fff}
             <div><dt>Email</dt><dd>info.palcarefoundation@gmail.com</dd></div>
             <div><dt>Registered office</dt><dd>1390, First Floor, Tilak Bazar, Delhi-110006</dd></div>
           </dl>
-          <div class="ctas"><a class="btn solid" style="background:var(--fdn)" href="mailto:info.palcarefoundation@gmail.com">Write to the Foundation</a></div>
+          <div class="ctas"><a class="btn solid" style="background:var(--fdn)" href="https://palcarefoundation.in" rel="noopener">Visit palcarefoundation.in ↗</a><a class="btn ghost" style="color:var(--fdn)" href="mailto:info.palcarefoundation@gmail.com">Write to the Foundation</a></div>
         </div>
       </div>
       <div>
@@ -415,11 +415,11 @@ footer a:hover{color:#fff}
 <footer class="band">
   <div class="wrap">
     <div><b>Pal Care Services</b>Private Limited<br>Providing health solutions with compassion.<br>DPIIT-recognised startup (DIPP295900)</div>
-    <div><b>Our arms</b><a href="#care">Pal Care Clinics</a><a href="#palliq">PalliQ AI</a><a href="#consulting">Continuum Health Consulting</a><a href="#foundation">Pal Care Foundation</a></div>
+    <div><b>Our arms</b><a href="#care">Pal Care Clinics</a><a href="#palliq">PalliQ AI</a><a href="#consulting">Continuum Health Consulting</a><a href="#foundation">Pal Care Foundation</a><a href="https://palcarefoundation.in" rel="noopener">palcarefoundation.in ↗</a></div>
     <div><b>Get the app</b><a href="https://play.google.com/store/apps/details?id=com.palliq">Google Play</a><a href="https://apps.apple.com/app/id6830513326">App Store</a></div>
     <div><b>Reach us</b>1433, Ground Floor, Novelty Street, Delhi-110006<br>E-1st, 339, Madangir, Dr Ambedkar Nagar, Delhi-110062<br>Mon–Sat 9 am – 10 pm · Sun 9 am – 2 pm<br>+91 70118 51844<br>director@palcareservicespvtltd.co.in</div>
   </div>
-  <div class="wrap legal">© <span id="yr">2026</span> Pal Care Services Private Limited · CIN U86904DL2025PTC442402 · Continuum Health Consulting, PalliQ™ and Pal Care Clinic are arms of Pal Care Services Pvt. Ltd. Pal Care Foundation is a separate charitable trust. · <a href="/privacy" style="display:inline">Privacy Policy</a></div>
+  <div class="wrap legal">© <span id="yr">2026</span> Pal Care Services Private Limited · CIN U86904DL2025PTC442402 · Continuum Health Consulting, PalliQ™ and Pal Care Clinic are arms of Pal Care Services Pvt. Ltd. <a href="https://palcarefoundation.in" style="display:inline">Pal Care Foundation</a> is a separate charitable trust. · <a href="/privacy" style="display:inline">Privacy Policy</a></div>
 </footer>
 
 <script>
@@ -447,7 +447,7 @@ const arms=[
  ['#care','Pal Care Clinics','Two clinics in Delhi: OPD, day care, in-patient and home-based palliative care.','var(--care)','opd'],
  ['#palliq','PalliQ AI','Our AI care-coordination platform and the PalliQ Home Care app.','var(--ai)','graph'],
  ['#consulting','Continuum Health Consulting','Programme design, M&E, research and AI/ML for public health.','var(--con)','me'],
- ['#foundation','Pal Care Foundation','Our charitable trust — community palliative care since 2020.','var(--fdn)','home']
+ ['#foundation','Pal Care Foundation','Our sister charitable trust — community palliative care since 2020. Visit palcarefoundation.in.','var(--fdn)','home']
 ];
 document.getElementById('arms').innerHTML=arms.map(([h,t,d,c,i])=>`<a class="arm" href="${h}" style="border-top:4px solid ${c}">${ico(c,P[i]).replace('class="ic"','class="ic" style="margin:0"')}<h3>${t}</h3><p>${d}</p><span style="color:${c}">Explore →</span></a>`).join('');
 const care=[
