@@ -94,6 +94,9 @@ nav a:hover{background:var(--line)}
 @media(max-width:860px){.split{grid-template-columns:minmax(0,1fr)}}
 .note{font-size:13px;color:var(--soft);margin-top:14px}
 .tint-ai .note{color:#D9AFC0}
+.vid{grid-template-columns:minmax(0,340px) minmax(0,1fr)}
+.vid video{width:100%;aspect-ratio:9/16;border-radius:28px;background:#1A0910;border:2px solid rgba(242,184,203,.35);box-shadow:0 30px 60px rgba(0,0,0,.35);display:block}
+@media(max-width:860px){.vid{grid-template-columns:minmax(0,1fr)}.vid video{max-width:340px;margin-inline:auto}}
 .stores{display:flex;flex-wrap:wrap;gap:12px;margin-top:22px}
 .store{display:flex;align-items:center;gap:10px;background:#fff;color:#2A0E19;border-radius:12px;padding:10px 16px;text-decoration:none;min-height:52px}
 .store small{display:block;font-size:12px;line-height:1.1}
@@ -274,6 +277,18 @@ footer a:hover{color:#fff}
     </div>
     <h3 style="margin:48px 0 16px;font-size:24px">What the app does</h3>
     <div class="grid3" id="appGrid"></div>
+    <div class="vid split" style="margin-top:56px">
+      <video controls playsinline preload="none" poster="media/palliq-hindi-promo-poster.jpg" aria-label="PalliQ Home Care promo video in Hindi">
+        <source src="media/palliq-hindi-promo.mp4" type="video/mp4">
+        Your browser can't play this video. <a href="media/palliq-hindi-promo.mp4">Download it</a>.
+      </video>
+      <div>
+        <p class="kicker" style="color:#F2B8CB"><i></i>Watch · हिंदी में</p>
+        <h3 style="font-size:clamp(26px,3vw,34px)">PalliQ Home Care in 45 seconds.</h3>
+        <p class="lede" style="margin-top:14px">See how families caring for someone seriously ill at home can book a nurse, consult a doctor, join the Caregiver Circle and keep their care team updated — all from one free app.</p>
+        <p class="note">Share it with families and caregivers who could use support at home.</p>
+      </div>
+    </div>
     <h3 style="margin:48px 0 8px;font-size:24px">One platform, four products</h3>
     <p class="lede" style="margin-bottom:20px">At its core is the Care Graph — a record of how a person's symptoms, function, care and goals change over time, not just a list of events.</p>
     <div class="grid3" id="suiteGrid"></div>
